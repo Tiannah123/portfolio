@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 450" font-family="Segoe UI, Helvetica, Arial, sans-serif">
+<defs><linearGradient id="g" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#2b1d4f"/><stop offset="1" stop-color="#5b3fa0"/></linearGradient></defs>
+<rect width="800" height="450" fill="url(#g)"/>
+<path d="M600 60 L700 100 L700 180 Q700 250 600 290 Q500 250 500 180 L500 100 Z" fill="#ffffff" fill-opacity="0.18" stroke="#ffffff" stroke-width="4" stroke-opacity="0.7"/><polyline points="560,175 590,205 645,145" fill="none" stroke="#ffffff" stroke-width="10" stroke-linecap="round"/>
+<text x="48" y="360" font-size="40" font-weight="700" fill="#ffffff">Smart Contract Audit Report</text>
+<text x="48" y="405" font-size="24" fill="#ffffff" fill-opacity="0.85">Solidity security review | findings and fixes</text>
+</svg>

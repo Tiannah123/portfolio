@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 450" font-family="Segoe UI, Helvetica, Arial, sans-serif">
+<defs><linearGradient id="g" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#0f3d3e"/><stop offset="1" stop-color="#1f6f78"/></linearGradient></defs>
+<rect width="800" height="450" fill="url(#g)"/>
+<g fill="none" stroke="#ffffff" stroke-opacity="0.75" stroke-width="5"><polygon points="600,60 690,110 690,210 600,260 510,210 510,110"/><polygon points="600,110 645,135 645,185 600,210 555,185 555,135"/></g>
+<text x="48" y="360" font-size="40" font-weight="700" fill="#ffffff">Foundry Fund Me</text>
+<text x="48" y="405" font-size="24" fill="#ffffff" fill-opacity="0.85">Solidity smart contract with Foundry tests</text>
+</svg>

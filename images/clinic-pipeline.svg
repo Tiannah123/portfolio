@@ -1,0 +1,89 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1100 520" font-family="Segoe UI, Helvetica, Arial, sans-serif">
+  <rect width="1100" height="520" fill="#FFFFFF"/>
+  <defs>
+    <marker id="a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto">
+      <path d="M0,0 L10,5 L0,10 z" fill="#5D6D7E"/>
+    </marker>
+  </defs>
+  <text x="30" y="38" font-size="20" font-weight="600" fill="#1F2D3D">Clinic analytics pipeline</text>
+  <text x="30" y="60" font-size="13" fill="#5D6D7E">Nightly: sources → raw → staging → checks → mart → dashboards. Every run and check is logged in ops.</text>
+
+  <!-- sources -->
+  <text x="30" y="98" font-size="12" font-weight="600" fill="#5D6D7E">SOURCES</text>
+  <g font-size="13" fill="#1F2D3D">
+    <rect x="30" y="108" width="180" height="44" rx="8" fill="#EEF2F6" stroke="#DDE3EA"/><text x="44" y="135">Visit form export</text>
+    <rect x="30" y="160" width="180" height="44" rx="8" fill="#EEF2F6" stroke="#DDE3EA"/><text x="44" y="187">EMR REST API</text>
+    <rect x="30" y="212" width="180" height="44" rx="8" fill="#EEF2F6" stroke="#DDE3EA"/><text x="44" y="239">EMR sales export</text>
+    <rect x="30" y="264" width="180" height="44" rx="8" fill="#EEF2F6" stroke="#DDE3EA"/><text x="44" y="291">Membership report</text>
+    <rect x="30" y="316" width="180" height="44" rx="8" fill="#EEF2F6" stroke="#DDE3EA"/><text x="44" y="343">Referral log</text>
+  </g>
+  <text x="30" y="384" font-size="11" fill="#5D6D7E">API: rate-limited (20/min, 300/h),</text>
+  <text x="30" y="399" font-size="11" fill="#5D6D7E">incremental "changes since" sync</text>
+
+  <!-- arrows sources -> raw -->
+  <g stroke="#5D6D7E" stroke-width="1.5" fill="none" marker-end="url(#a)">
+    <path d="M210 130 C 240 130, 240 230, 262 230"/>
+    <path d="M210 182 C 240 182, 240 230, 262 230"/>
+    <path d="M210 234 L 262 234"/>
+    <path d="M210 286 C 240 286, 240 238, 262 238"/>
+    <path d="M210 338 C 240 338, 240 238, 262 238"/>
+  </g>
+
+  <!-- PostgreSQL container -->
+  <rect x="262" y="84" width="560" height="330" rx="12" fill="#FFFFFF" stroke="#1F4E78" stroke-width="1.5" stroke-dasharray="5 4"/>
+  <text x="280" y="106" font-size="12" font-weight="600" fill="#1F4E78">POSTGRESQL</text>
+
+  <g font-size="13">
+    <rect x="280" y="150" width="120" height="150" rx="8" fill="#1F4E78"/>
+    <text x="340" y="180" text-anchor="middle" fill="#FFFFFF" font-weight="600">raw</text>
+    <text x="340" y="204" text-anchor="middle" fill="#D6E4F0" font-size="11">as received, JSONB</text>
+    <text x="340" y="222" text-anchor="middle" fill="#D6E4F0" font-size="11">files loaded once</text>
+    <text x="340" y="240" text-anchor="middle" fill="#D6E4F0" font-size="11">(content hash)</text>
+    <text x="340" y="258" text-anchor="middle" fill="#D6E4F0" font-size="11">PII columns dropped</text>
+
+    <rect x="420" y="150" width="120" height="150" rx="8" fill="#2E86C1"/>
+    <text x="480" y="180" text-anchor="middle" fill="#FFFFFF" font-weight="600">staging</text>
+    <text x="480" y="204" text-anchor="middle" fill="#EAF2F8" font-size="11">typed, cleaned</text>
+    <text x="480" y="222" text-anchor="middle" fill="#EAF2F8" font-size="11">spellings mapped</text>
+    <text x="480" y="240" text-anchor="middle" fill="#EAF2F8" font-size="11">test rows labelled</text>
+    <text x="480" y="258" text-anchor="middle" fill="#EAF2F8" font-size="11">(ref seed lists)</text>
+
+    <rect x="560" y="150" width="110" height="150" rx="8" fill="#E67E22"/>
+    <text x="615" y="180" text-anchor="middle" fill="#FFFFFF" font-weight="600">checks</text>
+    <text x="615" y="204" text-anchor="middle" fill="#FDEBD0" font-size="11">blocking: stop</text>
+    <text x="615" y="222" text-anchor="middle" fill="#FDEBD0" font-size="11">publish</text>
+    <text x="615" y="240" text-anchor="middle" fill="#FDEBD0" font-size="11">warning: log</text>
+
+    <rect x="690" y="150" width="115" height="150" rx="8" fill="#16A085"/>
+    <text x="747" y="180" text-anchor="middle" fill="#FFFFFF" font-weight="600">mart</text>
+    <text x="747" y="204" text-anchor="middle" fill="#D1F2EB" font-size="11">facts + dims</text>
+    <text x="747" y="222" text-anchor="middle" fill="#D1F2EB" font-size="11">read-only login</text>
+    <text x="747" y="240" text-anchor="middle" fill="#D1F2EB" font-size="11">for reporting</text>
+  </g>
+  <g stroke="#5D6D7E" stroke-width="1.5" fill="none" marker-end="url(#a)">
+    <path d="M400 225 L 418 225"/><path d="M540 225 L 558 225"/><path d="M670 225 L 688 225"/>
+  </g>
+
+  <rect x="280" y="330" width="525" height="66" rx="8" fill="#EEF2F6" stroke="#DDE3EA"/>
+  <text x="296" y="354" font-size="13" font-weight="600" fill="#1F2D3D">ops</text>
+  <text x="296" y="376" font-size="12" fill="#5D6D7E">run + step log · data-quality results · API sync bookmarks · versioned migrations (checksummed)</text>
+
+  <!-- outputs -->
+  <g stroke="#5D6D7E" stroke-width="1.5" fill="none" marker-end="url(#a)">
+    <path d="M822 200 C 850 200, 850 150, 878 150"/>
+    <path d="M822 250 C 850 250, 850 300, 878 300"/>
+  </g>
+  <rect x="878" y="108" width="190" height="90" rx="8" fill="#FFFFFF" stroke="#1F4E78" stroke-width="1.5"/>
+  <text x="894" y="134" font-size="14" font-weight="600" fill="#1F2D3D">Excel dashboard</text>
+  <text x="894" y="156" font-size="12" fill="#5D6D7E">11 tabs, rebuilt nightly</text>
+  <text x="894" y="174" font-size="12" fill="#5D6D7E">228 reconciliation checks;</text>
+  <text x="894" y="190" font-size="12" fill="#5D6D7E">old file kept if any fails</text>
+  <rect x="878" y="250" width="190" height="98" rx="8" fill="#FFFFFF" stroke="#1F4E78" stroke-width="1.5"/>
+  <text x="894" y="276" font-size="14" font-weight="600" fill="#1F2D3D">Power BI</text>
+  <text x="894" y="298" font-size="12" fill="#5D6D7E">11 pages, model as code</text>
+  <text x="894" y="316" font-size="12" fill="#5D6D7E">(TMDL + PBIR, generated)</text>
+  <text x="894" y="334" font-size="12" fill="#5D6D7E">synced date filters, DAX</text>
+
+  <rect x="30" y="440" width="1040" height="52" rx="8" fill="#F8F9FA" stroke="#DDE3EA"/>
+  <text x="46" y="471" font-size="13" fill="#1F2D3D"><tspan font-weight="600">Scheduler</tspan> runs <tspan font-family="Consolas, monospace">pipeline/run.py</tspan> nightly · advisory lock stops overlapping runs · a failed blocking check leaves yesterday's mart in place</text>
+</svg>
