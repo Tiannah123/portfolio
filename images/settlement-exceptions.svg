@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 450" font-family="Segoe UI, Helvetica, Arial, sans-serif">
+<defs><linearGradient id="g" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#1f3a5f"/><stop offset="1" stop-color="#2f6f9f"/></linearGradient></defs>
+<rect width="800" height="450" fill="url(#g)"/>
+<g font-size="21" fill="#ffffff" fill-opacity="0.85"><text x="48" y="78">Settles next month</text><text x="48" y="122">Missing</text><text x="48" y="166">Not in our records</text><text x="48" y="210">Failed, but paid</text><text x="48" y="254">Paid twice</text></g>
+<g fill="#ffffff"><rect x="270" y="60" width="480" height="24" rx="5" fill-opacity="0.35"/><rect x="270" y="104" width="74" height="24" rx="5" fill-opacity="0.95"/><rect x="270" y="148" width="64" height="24" rx="5" fill-opacity="0.95"/><rect x="270" y="192" width="62" height="24" rx="5" fill-opacity="0.95"/><rect x="270" y="236" width="53" height="24" rx="5" fill-opacity="0.95"/></g>
+<text x="48" y="360" font-size="40" font-weight="700" fill="#ffffff">Settlement Exception Report</text>
+<text x="48" y="405" font-size="24" fill="#ffffff" fill-opacity="0.85">SQL, Python, Excel | payment reconciliation</text>
+</svg>
